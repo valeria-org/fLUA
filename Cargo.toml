@@ -1,0 +1,25 @@
+[package]
+name = "fLUA"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74.1"
+license = "MIT"
+description = "An allocation-free, iced-style Lua 5.1-5.4 and LuaJIT bytecode decoder and encoder"
+readme = "README.md"
+repository = "https://github.com/valeria-org/fLUA"
+keywords = ["lua", "luajit", "decoder", "encoder", "no-std"]
+categories = ["no-std", "encoding", "development-tools::debugging"]
+
+[features]
+default = []
+alloc = []
+std = ["alloc"]
+
+[dependencies]
+
+[[example]]
+name = "disasm"
+required-features = ["std"]
+
+[package.metadata.docs.rs]
+all-features = true

@@ -1,0 +1,108 @@
+
+main <common.lua:0,0> (19 instructions, 76 bytes at 000002021A061260)
+0+ params, 7 slots, 0 upvalues, 4 locals, 8 constants, 1 function
+	1	[1]	LOADK    	0 -1	; 7
+	2	[2]	LOADK    	1 -2	; "a string constant"
+	3	[3]	NEWTABLE 	2 3 2
+	4	[3]	LOADK    	3 -3	; 1
+	5	[3]	LOADK    	4 -4	; 2
+	6	[3]	LOADK    	5 -5	; 3
+	7	[3]	SETTABLE 	2 -6 1	; "label" -
+	8	[3]	SETTABLE 	2 -7 -8	; "enabled" true
+	9	[3]	SETLIST  	2 3 1	; 1
+	10	[12]	CLOSURE  	3 0	; 000002021A061430
+	11	[12]	MOVE     	0 0
+	12	[12]	MOVE     	0 2
+	13	[12]	MOVE     	0 1
+	14	[13]	MOVE     	4 3
+	15	[13]	LOADK    	5 -4	; 2
+	16	[13]	LOADK    	6 -5	; 3
+	17	[13]	TAILCALL 	4 3 0
+	18	[13]	RETURN   	4 0
+	19	[13]	RETURN   	0 1
+constants (8) for 000002021A061260:
+	1	7
+	2	"a string constant"
+	3	1
+	4	2
+	5	3
+	6	"label"
+	7	"enabled"
+	8	true
+locals (4) for 000002021A061260:
+	0	seed	2	19
+	1	text	3	19
+	2	template	10	19
+	3	compute	14	19
+upvalues (0) for 000002021A061260:
+
+function <common.lua:4,12> (28 instructions, 112 bytes at 000002021A061430)
+1+ param, 10 slots, 3 upvalues, 13 locals, 5 constants, 1 function
+	1	[5]	GETUPVAL 	2 0	; seed
+	2	[5]	ADD      	2 2 0
+	3	[6]	LOADK    	3 -1	; 1
+	4	[6]	LOADK    	4 -2	; 4
+	5	[6]	LOADK    	5 -1	; 1
+	6	[6]	FORPREP  	3 1	; to 8
+	7	[6]	ADD      	2 2 6
+	8	[6]	FORLOOP  	3 -2	; to 7
+	9	[7]	GETGLOBAL	3 -3	; pairs
+	10	[7]	GETUPVAL 	4 1	; template
+	11	[7]	CALL     	3 2 4
+	12	[7]	JMP      	6	; to 19
+	13	[8]	GETGLOBAL	8 -4	; type
+	14	[8]	MOVE     	9 7
+	15	[8]	CALL     	8 2 2
+	16	[8]	EQ       	0 8 -5	; - "number"
+	17	[8]	JMP      	1	; to 19
+	18	[8]	ADD      	2 2 7
+	19	[7]	TFORLOOP 	3 2
+	20	[8]	JMP      	-8	; to 13
+	21	[10]	CLOSURE  	3 0	; 000002021A0615B0
+	22	[10]	MOVE     	0 2
+	23	[10]	GETUPVAL 	0 2	; text
+	24	[11]	MOVE     	4 3
+	25	[11]	VARARG   	5 0
+	26	[11]	TAILCALL 	4 0 0
+	27	[11]	RETURN   	4 0
+	28	[12]	RETURN   	0 1
+constants (5) for 000002021A061430:
+	1	1
+	2	4
+	3	"pairs"
+	4	"type"
+	5	"number"
+locals (13) for 000002021A061430:
+	0	a	1	28
+	1	arg	1	28
+	2	total	3	28
+	3	(for index)	6	9
+	4	(for limit)	6	9
+	5	(for step)	6	9
+	6	i	7	8
+	7	(for generator)	12	21
+	8	(for state)	12	21
+	9	(for control)	12	21
+	10	key	13	19
+	11	value	13	19
+	12	nested	24	28
+upvalues (3) for 000002021A061430:
+	0	seed
+	1	template
+	2	text
+
+function <common.lua:10,10> (7 instructions, 28 bytes at 000002021A0615B0)
+1 param, 5 slots, 2 upvalues, 1 local, 0 constants, 0 functions
+	1	[10]	GETUPVAL 	1 0	; total
+	2	[10]	MUL      	1 1 0
+	3	[10]	GETUPVAL 	2 1	; text
+	4	[10]	LOADBOOL 	3 0 0
+	5	[10]	LOADNIL  	4 4
+	6	[10]	RETURN   	1 5
+	7	[10]	RETURN   	0 1
+constants (0) for 000002021A0615B0:
+locals (1) for 000002021A0615B0:
+	0	b	1	7
+upvalues (2) for 000002021A0615B0:
+	0	total
+	1	text

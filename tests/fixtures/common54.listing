@@ -1,0 +1,107 @@
+
+main <common.lua:0,0> (18 instructions at 000001DAEF2515F0)
+0+ params, 7 slots, 1 upvalue, 4 locals, 4 constants, 1 function
+	1	[1]	VARARGPREP	0
+	2	[1]	LOADI    	0 7
+	3	[2]	LOADK    	1 0	; "a string constant"
+	4	[3]	NEWTABLE 	2 2 3	; 3
+	5	[3]	EXTRAARG 	0
+	6	[3]	LOADI    	3 1
+	7	[3]	LOADI    	4 2
+	8	[3]	LOADI    	5 3
+	9	[3]	SETFIELD 	2 1 1	; "label"
+	10	[3]	SETFIELD 	2 2 3k	; "enabled" true
+	11	[3]	SETLIST  	2 3 0
+	12	[12]	CLOSURE  	3 0	; 000001DAEF2516A0
+	13	[13]	MOVE     	4 3
+	14	[13]	LOADI    	5 2
+	15	[13]	LOADI    	6 3
+	16	[13]	TAILCALL 	4 3 1k	; 2 in
+	17	[13]	RETURN   	4 0 1k	; all out
+	18	[13]	RETURN   	4 1 1k	; 0 out
+constants (4) for 000001DAEF2515F0:
+	0	S	"a string constant"
+	1	S	"label"
+	2	S	"enabled"
+	3	B	true
+locals (4) for 000001DAEF2515F0:
+	0	seed	3	19
+	1	text	4	19
+	2	template	12	19
+	3	compute	13	19
+upvalues (1) for 000001DAEF2515F0:
+	0	_ENV	1	0
+
+function <common.lua:4,12> (31 instructions at 000001DAEF2516A0)
+1+ param, 10 slots, 4 upvalues, 13 locals, 3 constants, 1 function
+	1	[4]	VARARGPREP	1
+	2	[5]	GETUPVAL 	1 0	; seed
+	3	[5]	ADD      	1 1 0
+	4	[5]	MMBIN    	1 0 6	; __add
+	5	[6]	LOADI    	2 1
+	6	[6]	LOADI    	3 4
+	7	[6]	LOADI    	4 1
+	8	[6]	FORPREP  	2 2	; exit to 12
+	9	[6]	ADD      	1 1 5
+	10	[6]	MMBIN    	1 5 6	; __add
+	11	[6]	FORLOOP  	2 3	; to 9
+	12	[7]	GETTABUP 	2 1 0	; _ENV "pairs"
+	13	[7]	GETUPVAL 	3 2	; template
+	14	[7]	CALL     	2 2 5	; 1 in 4 out
+	15	[7]	TFORPREP 	2 7	; to 23
+	16	[8]	GETTABUP 	8 1 1	; _ENV "type"
+	17	[8]	MOVE     	9 7
+	18	[8]	CALL     	8 2 2	; 1 in 1 out
+	19	[8]	EQK      	8 2 0	; "number"
+	20	[8]	JMP      	2	; to 23
+	21	[8]	ADD      	1 1 7
+	22	[8]	MMBIN    	1 7 6	; __add
+	23	[7]	TFORCALL 	2 2
+	24	[7]	TFORLOOP 	2 9	; to 16
+	25	[9]	CLOSE    	2
+	26	[10]	CLOSURE  	2 0	; 000001DAEF2540B0
+	27	[11]	MOVE     	3 2
+	28	[11]	VARARG   	4 0	; all out
+	29	[11]	TAILCALL 	3 0 2k	; -1 in
+	30	[11]	RETURN   	3 0 2k	; all out
+	31	[12]	RETURN   	3 1 2k	; 0 out
+constants (3) for 000001DAEF2516A0:
+	0	S	"pairs"
+	1	S	"type"
+	2	S	"number"
+locals (13) for 000001DAEF2516A0:
+	0	a	1	32
+	1	total	5	32
+	2	(for state)	8	12
+	3	(for state)	8	12
+	4	(for state)	8	12
+	5	i	9	11
+	6	(for state)	15	25
+	7	(for state)	15	25
+	8	(for state)	15	25
+	9	(for state)	15	25
+	10	key	16	23
+	11	value	16	23
+	12	nested	27	32
+upvalues (4) for 000001DAEF2516A0:
+	0	seed	1	0
+	1	_ENV	0	0
+	2	template	1	2
+	3	text	1	1
+
+function <common.lua:10,10> (8 instructions at 000001DAEF2540B0)
+1 param, 5 slots, 2 upvalues, 1 local, 0 constants, 0 functions
+	1	[10]	GETUPVAL 	1 0	; total
+	2	[10]	MUL      	1 1 0
+	3	[10]	MMBIN    	1 0 8	; __mul
+	4	[10]	GETUPVAL 	2 1	; text
+	5	[10]	LOADFALSE	3
+	6	[10]	LOADNIL  	4 0	; 1 out
+	7	[10]	RETURN   	1 5 0	; 4 out
+	8	[10]	RETURN0  	
+constants (0) for 000001DAEF2540B0:
+locals (1) for 000001DAEF2540B0:
+	0	b	1	9
+upvalues (2) for 000001DAEF2540B0:
+	0	total	1	1
+	1	text	0	3
